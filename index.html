@@ -236,7 +236,7 @@
             document.getElementById('mainContent').classList.remove('hidden');
             initCharts();
         }
-
+ 
         function logout() { location.reload(); }
         function generatePDF() { window.print(); }
 
@@ -323,7 +323,14 @@
             modal.classList.remove('hidden');
             setTimeout(() => { box.classList.remove('scale-95', 'opacity-0'); box.classList.add('scale-100', 'opacity-100'); }, 10);
         }
-
+const firebaseConfig = {
+  apiKey: "AIzaSyCazrGzEQe-Puqjf3AMeY7GUoP8dHCmywg",
+  authDomain: "buildpro-new.firebaseapp.com",
+  projectId: "buildpro-new",
+  storageBucket: "buildpro-new.firebasestorage.app",
+  messagingSenderId: "812928724245",
+  appId: "1:812928724245:web:462687c21ae20b04b20d1c"
+};
         function closeModal() {
             const box = document.getElementById('modalBox');
             box.classList.add('scale-95', 'opacity-0');
@@ -331,5 +338,6 @@
         }
     </script>
 </body>
+
 
 </html>
